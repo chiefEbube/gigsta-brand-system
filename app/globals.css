@@ -3,21 +3,6 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* 
-  GIGSTA BRAND SYSTEM
-  ===================
-  Primary: Deep Teal (#0D5C63) - Trust, stability, professionalism
-  Secondary: Warm Sand (#F5F0E8) - Calm, approachable, local warmth
-  Accent: Soft Terracotta (#C67B5C) - Human warmth, Nigerian earth tones
-  
-  Cultural considerations for Nigeria:
-  - Avoids green (political associations with parties)
-  - Avoids red/yellow combinations (political)
-  - Deep teal reads as professional without being foreign
-  - Earth tones feel grounded and local
-  - High contrast for outdoor daylight use on low-end Android
-*/
-
 :root {
   /* Primary - Deep Teal: Trust, stability, professionalism */
   --background: oklch(0.98 0.005 80);
