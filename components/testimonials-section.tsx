@@ -38,7 +38,7 @@ export function TestimonialsSection() {
             Trusted by clients and providers
           </h2>
           <p className="mx-auto max-w-2xl text-pretty text-muted-foreground">
-            Hear from the people who use Gigsta every day—both those who book services and those who provide them.
+            Hear from the people who use Gigsta every day, both those who book services and those who provide them.
           </p>
         </div>
 

@@ -9,7 +9,7 @@ const services = [
     description:
       "Deep cleaning, regular maintenance, and specialized services for your home or office. Our professionals bring their own supplies.",
     features: ["Deep cleaning", "Regular maintenance", "Move-in/out cleaning", "Office cleaning"],
-    image: "/clean-modern-nigerian-living-room-interior-bright.jpg",
+    image: "/man-cleaning-floor-with-mop-full-shot.jpg",
   },
   {
     icon: ChefHat,
@@ -17,7 +17,7 @@ const services = [
     description:
       "Skilled cooks for daily meals, meal prep, or special occasions. Traditional Nigerian cuisine and continental options available.",
     features: ["Daily meal preparation", "Meal planning", "Event catering", "Special dietary needs"],
-    image: "/nigerian-chef-preparing-jollof-rice-traditional-ki.jpg",
+    image: "/medium-shot-diabetic-woman-checking-her-glucose-level.jpg",
   },
 ]
 
@@ -31,7 +31,7 @@ export function ServicesSection() {
             Quality services for your daily life
           </h2>
           <p className="mx-auto max-w-2xl text-pretty text-muted-foreground">
-            We start with what matters most—cleaning and cooking—delivered by professionals who take pride in their
+            We start with what matters most, cleaning and cooking delivered by professionals who take pride in their
             work.
           </p>
         </div>
@@ -39,7 +39,7 @@ export function ServicesSection() {
         <div className="grid gap-8 md:grid-cols-2">
           {services.map((service) => (
             <Card key={service.title} className="group overflow-hidden border-border transition-shadow hover:shadow-md">
-              <div className="aspect-[4/3] overflow-hidden bg-muted">
+              <div className="aspect-4/3 overflow-hidden bg-muted">
                 <img
                   src={service.image || "/placeholder.svg"}
                   alt={service.title}
@@ -57,7 +57,6 @@ export function ServicesSection() {
                 <ul className="mb-6 grid grid-cols-2 gap-2">
                   {service.features.map((feature) => (
                     <li key={feature} className="flex items-center gap-2 text-sm text-muted-foreground">
-                      <div className="h-1.5 w-1.5 rounded-full bg-primary" />
                       {feature}
                     </li>
                   ))}

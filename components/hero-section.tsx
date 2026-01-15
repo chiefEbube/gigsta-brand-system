@@ -54,15 +54,15 @@ export function HeroSection() {
 
           {/* Right Image */}
           <div className="relative hidden lg:block">
-            <div className="aspect-[4/5] overflow-hidden rounded-2xl bg-muted">
+            <div className="overflow-hidden rounded-2xl bg-muted">
               <img
-                src="/professional-african-woman-cleaner-in-uniform-smil.jpg"
+                src="/medium-shot-woman-doing-housework (1).jpg"
                 alt="Professional Gigsta service provider"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
               />
             </div>
             {/* Floating Card */}
-            <div className="absolute -bottom-6 -left-6 rounded-xl border border-border bg-card p-4 shadow-lg">
+            <div className="absolute -bottom-8 -left-12 rounded-xl border border-border bg-card p-4 shadow-lg">
               <div className="flex items-center gap-3">
                 <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10">
                   <Shield className="h-5 w-5 text-primary" />
