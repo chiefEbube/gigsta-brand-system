@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Button } from "@/components/ui/button"
 import { Shield, Clock, Users } from "lucide-react"
 
@@ -55,10 +56,12 @@ export function HeroSection() {
           {/* Right Image */}
           <div className="relative hidden lg:block">
             <div className="overflow-hidden rounded-2xl bg-muted">
-              <img
+              <Image
                 src="/medium-shot-woman-doing-housework (1).jpg"
                 alt="Professional Gigsta service provider"
-                className="h-full w-full object-contain"
+                className="h-full w-full object-contain rounded-2xl"
+                width={600}
+                height={800}
               />
             </div>
             {/* Floating Card */}

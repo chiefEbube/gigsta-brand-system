@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Sparkles, ChefHat, ArrowRight } from "lucide-react"
@@ -40,10 +41,12 @@ export function ServicesSection() {
           {services.map((service) => (
             <Card key={service.title} className="group overflow-hidden border-border transition-shadow hover:shadow-md">
               <div className="aspect-4/3 overflow-hidden bg-muted">
-                <img
+                <Image
                   src={service.image || "/placeholder.svg"}
                   alt={service.title}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  width={400}
+                  height={300}
                 />
               </div>
               <CardContent className="p-6">
